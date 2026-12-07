@@ -1,0 +1,3 @@
+Prime-power congruences checked: 1580
+square: M=104, pairs=79976, pairs with large prime=50768, distinct large primes=21153, log mass fraction=0.525119107
+triangular: M=104, pairs=40482, pairs with large prime=22626, distinct large primes=9902, log mass fraction=0.484443513

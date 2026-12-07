@@ -1,0 +1,4 @@
+Pell ring orders verified at (2, 3, 7, 11, 19, 23)
+N=36: 11 distinct p>N
+N=1225: 365 distinct p>N
+N=41616: 13859 distinct p>N
